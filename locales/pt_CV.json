@@ -1,0 +1,45 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "save": "Guardar",
+    "delete": "Deletar",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "close": "Fechar",
+    "search": "Procurar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "no_results": "Nenhum resultado encontrado"
+  },
+  "home": {
+    "title": "Coné - Entrega de Comida",
+    "nearby_vendors": "Vendedores Próximos",
+    "search_restaurants": "Procurar restaurantes...",
+    "delivery": "Entrega",
+    "pickup": "Retirar",
+    "distance": "Distância",
+    "rating": "Avaliação",
+    "delivery_time": "Tempo de Entrega",
+    "min": "min"
+  },
+  "order": {
+    "title": "Meu Pedido",
+    "order_id": "ID do Pedido",
+    "status": "Status",
+    "created_at": "Criado em",
+    "estimated_delivery": "Entrega Estimada"
+  },
+  "profile": {
+    "title": "Perfil",
+    "edit_profile": "Editar Perfil",
+    "settings": "Configurações",
+    "language": "Idioma",
+    "logout": "Sair"
+  }
+}

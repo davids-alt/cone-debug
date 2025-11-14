@@ -1,0 +1,26 @@
+export default ({ config }) => ({
+  ...config,
+  name: 'bolt-expo-nativewind',
+  slug: 'bolt-expo-nativewind',
+  version: '1.0.0',
+  orientation: 'portrait',
+  icon: './assets/images/icon.png',
+  scheme: 'myapp',
+  userInterfaceStyle: 'automatic',
+  newArchEnabled: true,
+  plugins: ['expo-router', 'expo-font', 'expo-web-browser'],
+  sdkVersion: '54.0.0',
+  platforms: ['ios', 'android', 'web'],
+  ios: { supportsTablet: true },
+  web: {
+    bundler: 'metro',
+    output: 'single',
+    favicon: './assets/images/favicon.png',
+  },
+  experiments: { typedRoutes: true },
+  extra: {
+    EXPO_PUBLIC_SUPABASE_URL: process.env.EXPO_PUBLIC_SUPABASE_URL,
+    EXPO_PUBLIC_SUPABASE_ANON_KEY: process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY,
+    EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY: process.env.EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY,
+  },
+});
