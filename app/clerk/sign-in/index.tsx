@@ -23,12 +23,11 @@ export default function ClerkSignInScreen() {
   const isWeb = Platform.OS === 'web';
 
   const redirectUrl = useMemo(() => {
-    if (Platform.OS === 'web') return undefined;
-
+    if (Platform.OS === "web") return undefined;
     return makeRedirectUri({
-      scheme: 'myapp',
+      scheme: "myapp",
       path: SSO_CALLBACK_PATH,
-      preferLocalhost: true, // Expo Go uses exp+myapp://
+      preferLocalhost: true,
     });
   }, []);
 
